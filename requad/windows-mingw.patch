@@ -1,0 +1,11 @@
+--- a/libs/CoMISo/Base/Config/BaseDefines.hh	2026-12-17 11:26:25
++++ b/libs/CoMISo/Base/Config/BaseDefines.hh	2026-12-17 11:26:25
+@@ -45,7 +45,7 @@
+ #define STD_ARRAY_AVAILABLE
+ #endif
+ 
+-#ifndef _MSC_VER
++#if !defined(_MSC_VER) && !defined(__MINGW32__)
+ #define sprintf_s snprintf
+ #endif
+ 

@@ -1,0 +1,13 @@
+diff --git a/CMakeLists.txt b/CMakeLists.txt
+index 4981231..115ccd8 100644
+--- a/CMakeLists.txt
++++ b/CMakeLists.txt
+@@ -1,7 +1,7 @@
+ CMAKE_MINIMUM_REQUIRED(VERSION 3.9)
+ 
+ IF(POLICY CMP0048) 
+-  CMAKE_POLICY(SET CMP0048 OLD) 
++  CMAKE_POLICY(SET CMP0048 NEW) 
+ ENDIF(POLICY CMP0048)
+ 
+ IF(POLICY CMP0043) 
